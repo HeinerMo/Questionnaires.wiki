@@ -1,7 +1,7 @@
 
 # Project Title
 
-* [Documentation](#documentation)
+* [Documentation](#test)
 * [General Information](#general-information)
 * [Installation](#installation)
   * [Chromium](#chromium)
