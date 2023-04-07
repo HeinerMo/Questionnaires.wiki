@@ -1,5 +1,4 @@
 
 # Questionnaires
 
-* Design
-  * [Architecture](Architecture)
+* [Architecture](Architecture)
