@@ -1,7 +1,9 @@
 # Architecture
+The following section describes the architecture used to develop the system.
 
 ## Layers
 This system has four layers that makes the system safer and maintainable.
+
 ### Entity
 This layer defines the entities required by the system:
 1. Answer: Represents and answer given by and user to a question. 
@@ -31,7 +33,17 @@ This layer defines the entities required by the system:
 
 ### Views.
 This layer consist of the front end application developed in Angular.
+
 ### Data Access.
 This layer consist of a Rest API that access the data in the database and serves it to the business layer in a safe manner using the entities of the Entity layer.
+
 ### Business.
 Serves the data from the business layer to the View layer for it to be displayed, modified or updated. Using the entities of the Entity layer.
+
+## Physical Distribution
+This system was designed to interact with two more systems that where already present in the organization: The security API and the Report generating system. The development team did not had access to this internal systems, so the security API was replaced with a mock up version that had limited functionality and the reports system was replaced with a simple tabular view.
+When deployed, this system should have four separate servers: 
+1. A server for the view layer. 
+2. A server for the Rest API (Data, entity and business layers)
+3. A server for the security API.
+4. A server for the report API. 
