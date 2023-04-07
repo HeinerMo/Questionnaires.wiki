@@ -30,5 +30,8 @@ This layer defines the entities required by the system:
   * SysAdmin: This role has total access to all aspects of the system: create, update and delete categories, subcategories, questionnaires (even if they are not the owner), view questionnaires results and in general, they are in charge of maintaining the system.
 
 ### Views.
+This layer consist of the front end application developed in Angular.
 ### Data Access.
+This layer consist of a Rest API that access the data in the database and serves it to the business layer in a safe manner using the entities of the Entity layer.
 ### Business.
+Serves the data from the business layer to the View layer for it to be displayed, modified or updated. Using the entities of the Entity layer.
